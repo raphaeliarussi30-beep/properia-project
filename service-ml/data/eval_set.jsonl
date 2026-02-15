@@ -1,0 +1,10 @@
+{"queryText":"T2 em Porto até 1200€","labels":["nearMetro"]}
+{"queryText":"Apartamento T3 com varanda e garagem em Lisboa","labels":["quietArea"]}
+{"queryText":"Quero casa perto de escolas e parques","labels":["nearSchools","nearParks","familyFriendly"]}
+{"queryText":"Apartamento no centro, perto de metro","labels":["nearMetro"]}
+{"queryText":"Preciso de um sitio calmo para familia","labels":["familyFriendly","quietArea"]}
+{"queryText":"Rent a 2 bedroom apartment near subway","labels":["nearMetro"]}
+{"queryText":"House with garden in a quiet area","labels":["quietArea","petFriendly"]}
+{"queryText":"Looking for a place close to schools and parks","labels":["nearSchools","nearParks","familyFriendly"]}
+{"queryText":"I want nightlife and restaurants nearby","labels":["nearParks"]}
+{"queryText":"Apartamento com boa mobilidade perto de transportes","labels":["nearMetro"]}

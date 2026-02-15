@@ -1,0 +1,80 @@
+/* ========================================================================
+   Component: Versions
+ ========================================================================== */
+
+.versions {
+    padding-top: 80px;
+    padding-bottom: 30px;
+    background: #fff;
+}
+
+.version-pic {
+    margin: 0 auto;
+    max-width: 150px;
+    width: 80px;
+    height: 80px;
+    @include media-breakpoint-up(md) {
+        width: 128px;
+        height: 128px;
+    }
+}
+
+.bottom-space {
+    margin-bottom: 80px;
+}
+
+.bg-gray {
+    background-color: $gray;
+}
+
+.input-unstyled {
+    border: 0 !important;
+    background: transparent !important;
+    outline: none !important;
+    padding: 0;
+    margin: 0;
+    height: auto;
+    box-shadow: 0 0 0 #000 !important;
+}
+
+// feedback text to show after vote
+.form-sent-feedback {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 0;
+    opacity: 0;
+    transform: translateY(-15px);
+}
+
+.form-vote {
+    position: relative;
+    z-index: 1;
+    // vote sent state
+    &-sent {
+        opacity: 0;
+        transition: opacity .3s ease-out;
+        pointer-events: none;
+        + .form-sent-feedback {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all .3s ease-out .3s;
+        }
+    }
+}
+
+.btn-shake {
+    animation: shake 0.82s cubic-bezier(.36,.07,.19,.97) both;
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+}
+
+@keyframes shake {
+    10%, 90% { transform: translate3d(-1px, 0, 0); }
+    20%, 80% { transform: translate3d(2px, 0, 0); }
+    30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+    40%, 60% { transform: translate3d(4px, 0, 0); }
+}

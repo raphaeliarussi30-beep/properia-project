@@ -1,0 +1,146 @@
+[
+  {
+    "id": "P01",
+    "prompt": "apartamento T2 preciso perto de farmacia evitar bares",
+    "expected": {
+      "mustFeatureKeys": ["HEALTH_PHARMACY_MIN_M"],
+      "avoidFeatureKeys": ["FOOD_BAR_MIN_M"]
+    }
+  },
+  {
+    "id": "P02",
+    "prompt": "apartamento T2 perto do metro",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["TRANSPORT_METRO_MIN_M"]
+    }
+  },
+  {
+    "id": "P03",
+    "prompt": "apartamento T3 preciso de varanda",
+    "expected": {
+      "requiredPropertyFeatures": ["VARANDA"]
+    }
+  },
+  {
+    "id": "P04",
+    "prompt": "moradia T3 com garagem e evitar piscina",
+    "expected": {
+      "preferredOrRequiredPropertyFeatures": ["GARAGEM"],
+      "avoidedPropertyFeatures": ["PISCINA"]
+    }
+  },
+  {
+    "id": "P05",
+    "prompt": "arrendar no porto perto de hospital",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["HEALTH_HOSPITAL_MIN_M"]
+    }
+  },
+  {
+    "id": "P06",
+    "prompt": "comprar apartamento em lisboa perto do metro",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["TRANSPORT_METRO_MIN_M"]
+    }
+  },
+  {
+    "id": "P07",
+    "prompt": "apartamento T2 zona calma evitar bares e discotecas",
+    "expected": {
+      "avoidFeatureKeys": ["FOOD_BAR_MIN_M", "FOOD_NIGHTCLUB_MIN_M"]
+    }
+  },
+  {
+    "id": "P08",
+    "prompt": "apartamento com vista mar e varanda",
+    "expected": {
+      "preferredOrRequiredPropertyFeatures": ["VISTA_MAR", "VARANDA"]
+    }
+  },
+  {
+    "id": "P09",
+    "prompt": "apartamento mobilado perto de supermercado",
+    "expected": {
+      "preferredOrRequiredPropertyFeatures": ["MOBILADO"],
+      "mustOrShouldFeatureKeys": ["SHOP_SUPERMARKET_MIN_M"]
+    }
+  },
+  {
+    "id": "P10",
+    "prompt": "T2 perto de creche e escola",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["EDUCATION_CHILDCARE_MIN_M", "EDUCATION_SCHOOL_MIN_M"]
+    }
+  },
+  {
+    "id": "P11",
+    "prompt": "T2 sem piscina",
+    "expected": {
+      "avoidedPropertyFeatures": ["PISCINA"]
+    }
+  },
+  {
+    "id": "P12",
+    "prompt": "não aceito sem elevador",
+    "expected": {
+      "requiredPropertyFeatures": ["ELEVADOR"]
+    }
+  },
+  {
+    "id": "P13",
+    "prompt": "quero apartamento com garagem e elevador",
+    "expected": {
+      "preferredOrRequiredPropertyFeatures": ["GARAGEM", "ELEVADOR"]
+    }
+  },
+  {
+    "id": "P14",
+    "prompt": "perto de praia e evitar bares",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["BEACH_MIN_M"],
+      "avoidFeatureKeys": ["FOOD_BAR_MIN_M"]
+    }
+  },
+  {
+    "id": "P15",
+    "prompt": "zona familiar perto de parque e escola",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["LEISURE_PARK_COUNT_1000M", "EDUCATION_SCHOOL_MIN_M"]
+    }
+  },
+  {
+    "id": "P16",
+    "prompt": "evitar autoestrada e rua movimentada",
+    "expected": {
+      "avoidFeatureKeys": ["ROAD_MOTORWAY_MIN_M", "ROAD_MAJOR_MIN_M"]
+    }
+  },
+  {
+    "id": "P17",
+    "prompt": "apartamento T1 perto de restaurantes",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["FOOD_RESTAURANT_COUNT_1000M"]
+    }
+  },
+  {
+    "id": "P18",
+    "prompt": "preciso de garagem e evitar bares",
+    "expected": {
+      "requiredPropertyFeatures": ["GARAGEM"],
+      "avoidFeatureKeys": ["FOOD_BAR_MIN_M"]
+    }
+  },
+  {
+    "id": "P19",
+    "prompt": "quero comprar apartamento no porto T2",
+    "expected": {}
+  },
+  {
+    "id": "P20",
+    "prompt": "arrendamento T2 com varanda perto do metro",
+    "expected": {
+      "mustOrShouldFeatureKeys": ["TRANSPORT_METRO_MIN_M"],
+      "preferredOrRequiredPropertyFeatures": ["VARANDA"]
+    }
+  }
+]

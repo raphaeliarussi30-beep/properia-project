@@ -1,0 +1,93 @@
+[
+  {
+    "name": "must avoid and required feature",
+    "input": {
+      "lifestyleIntents": {
+        "QUIET": 0.8
+      },
+      "propertyIntents": {},
+      "must": [
+        {
+          "type": "MUST",
+          "featureKey": "HEALTH_PHARMACY_MIN_M",
+          "operator": "lte",
+          "value": 800,
+          "weight": 3
+        }
+      ],
+      "should": [
+        {
+          "type": "SHOULD",
+          "featureKey": "HEALTH_HOSPITAL_MIN_M",
+          "operator": "lte",
+          "value": 1500,
+          "weight": 2
+        }
+      ],
+      "avoid": [
+        {
+          "type": "AVOID",
+          "featureKey": "FOOD_BAR_MIN_M",
+          "operator": "lte",
+          "value": 150,
+          "weight": 1
+        }
+      ],
+      "requiredPropertyFeatures": ["VARANDA"],
+      "preferredPropertyFeatures": [],
+      "avoidedPropertyFeatures": []
+    },
+    "expected": {
+      "intentVersion": "v1",
+      "lifestyleIntents": {
+        "QUIET": 0.8
+      },
+      "propertyIntents": {},
+      "must": [
+        {
+          "type": "MUST",
+          "featureKey": "HEALTH_PHARMACY_MIN_M",
+          "operator": "lte",
+          "value": 800,
+          "weight": 3
+        }
+      ],
+      "should": [
+        {
+          "type": "SHOULD",
+          "featureKey": "HEALTH_HOSPITAL_MIN_M",
+          "operator": "lte",
+          "value": 1500,
+          "weight": 2
+        }
+      ],
+      "avoid": [
+        {
+          "type": "AVOID",
+          "featureKey": "FOOD_BAR_MIN_M",
+          "operator": "lte",
+          "value": 150,
+          "weight": 1
+        }
+      ],
+      "requiredPropertyFeatures": ["VARANDA"],
+      "preferredPropertyFeatures": [],
+      "avoidedPropertyFeatures": []
+    }
+  },
+  {
+    "name": "empty parser intent",
+    "input": {},
+    "expected": {
+      "intentVersion": "v1",
+      "lifestyleIntents": {},
+      "propertyIntents": {},
+      "must": [],
+      "should": [],
+      "avoid": [],
+      "requiredPropertyFeatures": [],
+      "preferredPropertyFeatures": [],
+      "avoidedPropertyFeatures": []
+    }
+  }
+]

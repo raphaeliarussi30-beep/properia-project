@@ -1,0 +1,2 @@
+ALTER TABLE "Listing"
+  ADD COLUMN "isPetFriendly" BOOLEAN NOT NULL DEFAULT false;

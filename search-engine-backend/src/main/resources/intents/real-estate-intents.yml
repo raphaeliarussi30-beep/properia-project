@@ -1,0 +1,524 @@
+lifestyle_intents:
+  FAMILY:
+    threshold: 4
+    strong:
+      - familia
+      - familias
+      - familiar
+      - ambiente familiar
+      - filho
+      - filha
+      - filhos
+      - crianca
+      - criancas
+      - bebe
+      - bebes
+      - recem nascido
+      - creche
+      - infantario
+      - jardim de infancia
+      - pre escolar
+      - escola
+      - escola basica
+      - escola primaria
+      - colegio
+      - bercario
+      - escola infantil
+      - escola fundamental
+    medium:
+      - escolas
+      - miudo
+      - miuda
+      - miudos
+      - miudas
+      - garoto
+      - garota
+      - garotos
+      - garotas
+      - parque infantil
+      - parquinho
+      - playground
+      - area para criancas
+      - zona calma
+      - zona residencial
+      - bairro tranquilo
+      - condominio familiar
+      - seguro para criancas
+    weak:
+      - puto
+      - putos
+      - moleque
+      - molecada
+      - pirralho
+  QUIET:
+    threshold: 4
+    strong:
+      - tranquilo
+      - tranquila
+      - zona bem tranquila
+      - zona calma
+      - zona tranquila
+      - area calma
+      - area tranquila
+      - bairro calmo
+      - bairro tranquilo
+      - rua calma
+      - rua tranquila
+      - silencioso
+      - silenciosa
+      - muito silencioso
+      - muito silenciosa
+      - pouco barulho
+      - sem barulho a noite
+      - sem barulho à noite
+      - barulho a noite
+      - barulho à noite
+      - sem barulho
+      - sem ruido
+      - baixo ruido
+      - longe do barulho
+      - longe de bares
+      - longe de discotecas
+      - sensivel a barulho
+      - sensível a barulho
+      - ambiente tranquilo
+    medium:
+      - sossegado
+      - sossegada
+      - residencial
+      - zona residencial
+      - bairro residencial
+      - rua sossegada
+      - pouco movimento
+      - movimento a noite
+      - movimento à noite
+      - transito reduzido
+    weak:
+      - calmo
+      - calma
+      - quieto
+      - quieta
+  NIGHTLIFE:
+    threshold: 4
+    strong:
+      - vida noturna
+      - zona animada
+      - area animada
+      - bairro animado
+      - zona de bares
+      - zona de festas
+      - discoteca
+      - balada
+      - boate
+      - perto da vida noturna
+      - no centro da noite
+    medium:
+      - bares
+      - barzinhos
+      - restaurantes
+      - zona de restaurantes
+      - agitado
+      - agitada
+      - bairro agitado
+      - movimentado
+      - movimentada
+      - regiao movimentada
+      - pubs
+      - casa noturna
+    weak:
+      - bar
+      - pub
+      - movimento
+      - noitada
+      - animado
+      - animada
+  CENTRAL:
+    threshold: 4
+    strong:
+      - zona central
+      - area central
+      - localizacao central
+      - no centro
+      - em pleno centro
+      - centro da cidade
+      - baixa
+      - baixa da cidade
+      - centro historico
+      - regiao central
+      - bairro central
+    medium:
+      - centro
+      - central
+      - proximo ao centro
+      - perto do centro
+      - acesso ao centro
+      - facil acesso ao centro
+    weak:
+      - downtown
+      - miolo da cidade
+  WALKABLE:
+    threshold: 4
+    strong:
+      - fazer tudo a pe
+      - da para ir a pe
+      - da pra ir a pe
+      - tudo a pe
+      - tudo perto
+      - faz se tudo a pe
+      - faz tudo a pe
+      - nao precisa de carro
+      - dispensa carro
+    medium:
+      - a pe
+      - perto de tudo
+      - proximo de tudo
+      - perto de comercio
+      - perto de servicos
+      - comercio proximo
+      - walkable
+      - bairro caminhavel
+    weak:
+      - andando
+      - da para caminhar
+      - da pra caminhar
+      - caminhando
+  COMMUTE:
+    threshold: 4
+    strong:
+      - perto do metro
+      - proximo do metro
+      - proximo ao metro
+      - ao lado do metro
+      - a 5 minutos do metro
+      - perto da estacao
+      - proximo da estacao
+      - perto da estacao de comboio
+      - perto da estacao de trem
+      - facil acesso ao metro
+      - facil acesso a estacao
+    medium:
+      - metro
+      - comboio
+      - trem
+      - autocarro
+      - onibus
+      - paragem de autocarro
+      - ponto de onibus
+      - transportes publicos
+      - transporte publico
+      - terminal rodoviario
+    weak:
+      - estacao
+      - paragem
+      - ponto de onibus
+  GREEN:
+    threshold: 4
+    strong:
+      - areas verdes
+      - zona verde
+      - area verde
+      - muita natureza
+      - natureza
+      - junto a natureza
+      - proximo de parque natural
+    medium:
+      - parque
+      - parques
+      - jardim
+      - jardins
+      - espaco verde
+      - ar puro
+      - zona arborizada
+      - area arborizada
+    weak:
+      - ecologico
+      - trilhas
+      - verde
+  SHOPPING:
+    threshold: 4
+    strong:
+      - supermercado
+      - shopping
+      - centro comercial
+      - perto do shopping
+      - proximo ao shopping
+      - zona comercial
+    medium:
+      - mercado
+      - mercearia
+      - comercio
+      - lojas
+      - continente
+      - pingo doce
+      - mercadona
+      - lidl
+      - intermarche
+      - mini preco
+    weak:
+      - compras
+      - shopping center
+  HEALTHCARE:
+    threshold: 4
+    strong:
+      - hospital
+      - farmacia
+      - centro de saude
+      - posto de saude
+      - unidade de saude
+    medium:
+      - clinica
+      - medico
+      - dentista
+      - consultorio
+      - laboratorio
+    weak:
+      - saude
+  CONVENIENCE:
+    threshold: 4
+    strong:
+      - tudo perto
+      - perto de tudo
+      - facil acesso a servicos
+      - proximo de servicos
+    medium:
+      - servicos
+      - multibanco
+      - atm
+      - ctt
+      - correios
+      - lavandaria
+      - banco
+      - farmacia proxima
+    weak:
+      - conveniente
+  INVESTOR:
+    threshold: 5
+    strong:
+      - investimento
+      - investir
+      - boa rentabilidade
+      - alta rentabilidade
+      - yield
+      - cap rate
+      - excelente retorno
+    medium:
+      - rendimento
+      - retorno
+      - valorizacao
+      - imovel para investir
+      - gerar renda
+      - renda passiva
+    weak:
+      - investidor
+  SHORT_TERM_RENTAL:
+    threshold: 5
+    strong:
+      - alojamento local
+      - airbnb
+      - curta duracao
+      - arrendamento de curta duracao
+      - arrendamento turistico
+    medium:
+      - temporada
+      - turistico
+      - aluguel por temporada
+      - arrendamento temporario
+    weak:
+      - temporario
+  CAR_FRIENDLY:
+    threshold: 4
+    strong:
+      - autoestrada
+      - via rapida
+      - para quem tem carro
+      - acesso direto a autoestrada
+      - facil acesso rodoviario
+    medium:
+      - estacionamento facil
+      - estacionar facil
+      - facil acesso
+      - acesso rapido
+      - estacionar facil
+      - boa acessibilidade de carro
+    weak:
+      - carro
+  BEACH:
+    threshold: 4
+    strong:
+      - perto da praia
+      - proximo da praia
+      - junto a praia
+      - beira mar
+      - beira mar
+      - perto do mar
+      - frente mar
+      - pe na areia
+    medium:
+      - praia
+      - orla
+      - litoral
+    weak:
+      - mar
+  TOURISM:
+    threshold: 4
+    strong:
+      - evitar zonas turisticas
+      - evitar zona turistica
+      - evitar turismo
+      - sem turismo
+      - pouco turistico
+      - pouco turistica
+    medium:
+      - turistico
+      - turistica
+      - turismo
+      - zona turistica
+      - areas turisticas
+    weak:
+      - turistas
+property_intents:
+  AFFORDABLE:
+    threshold: 4
+    strong:
+      - barato
+      - barata
+      - preco baixo
+      - baixo custo
+      - valor abaixo do mercado
+    medium:
+      - acessivel
+      - custo beneficio
+      - orcamento
+      - bom preco
+    weak:
+      - economico
+  FURNISHED:
+    threshold: 4
+    strong:
+      - mobilado
+      - mobiliado
+      - chave na mao
+      - pronto a habitar
+      - pronto para morar
+    medium:
+      - equipado
+      - com moveis
+      - semi mobilado
+      - semi mobiliado
+    weak:
+      - mobilia
+  NEW_OR_RENOVATED:
+    threshold: 4
+    strong:
+      - nova construcao
+      - obra nova
+      - a estrear
+      - reformado
+      - remodelado
+      - totalmente renovado
+    medium:
+      - recentemente renovado
+      - como novo
+      - novo
+    weak:
+      - renovado
+  GARAGE_PARKING:
+    threshold: 4
+    strong:
+      - garagem
+      - lugar de garagem
+      - vaga de garagem
+    medium:
+      - vaga
+      - estacionamento
+      - parqueamento
+      - vaga coberta
+      - garagem fechada
+    weak:
+      - parking
+      - box
+  OUTDOOR_SPACE:
+    threshold: 4
+    strong:
+      - varanda
+      - terraco
+      - jardim
+      - quintal
+      - area externa privativa
+    medium:
+      - area externa
+      - patio
+      - espaco exterior
+    weak:
+      - exterior
+  PET_FRIENDLY:
+    threshold: 4
+    strong:
+      - pet friendly
+      - aceita animais
+      - aceita pets
+      - animais permitidos
+    medium:
+      - animais de estimacao
+      - cao
+      - cachorro
+      - gato
+    weak:
+      - dog friendly
+  SECURITY:
+    threshold: 4
+    strong:
+      - condominio fechado
+      - portaria
+      - porteiro
+      - seguranca 24h
+    medium:
+      - seguranca
+      - vigilancia
+      - alarme
+      - porteiro 24h
+    weak:
+      - cameras
+  ACCESSIBILITY:
+    threshold: 4
+    strong:
+      - elevador
+      - mobilidade reduzida
+      - cadeira de rodas
+      - acesso adaptado
+    medium:
+      - sem escadas
+      - rampa
+      - piso terreo
+      - wc adaptado
+    weak:
+      - acessivel
+  LUXURY:
+    threshold: 5
+    strong:
+      - luxo
+      - alto padrao
+      - acabamentos de luxo
+      - penthouse
+    medium:
+      - premium
+      - exclusivo
+      - condominio de luxo
+      - cobertura
+    weak:
+      - sofisticado
+  SEA_VIEW:
+    threshold: 4
+    strong:
+      - vista mar
+      - vista para o mar
+      - frente mar
+      - pe na areia
+    medium:
+      - beira mar
+      - beira mar
+      - perto da praia
+      - proximo da praia
+    weak:
+      - praia
+      - orla

@@ -1,0 +1,1109 @@
+{
+  "summary": {
+    "startedAt": "2026-02-15T00:26:36.025Z",
+    "finishedAt": "2026-02-15T00:26:37.223Z",
+    "baseUrl": "http://localhost:3000",
+    "totalCases": 20,
+    "passedCases": 15,
+    "failedCases": 5,
+    "passRate": 75
+  },
+  "rows": [
+    {
+      "id": "P01",
+      "prompt": "apartamento T2 preciso perto de farmacia evitar bares",
+      "ok": true,
+      "checks": {
+        "mustFeatureKeys": true,
+        "avoidFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "81d5079a-71e5-49c6-aee9-788cd10ef98a",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 1,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 1
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P02",
+      "prompt": "apartamento T2 perto do metro",
+      "ok": true,
+      "checks": {
+        "mustOrShouldFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "8444a177-deaf-4a45-9eee-6d39f106d4f7",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 1,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P03",
+      "prompt": "apartamento T3 preciso de varanda",
+      "ok": true,
+      "checks": {
+        "requiredPropertyFeatures": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "ba584be9-29fb-4d11-bb68-c96edf4d5452",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 1,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P04",
+      "prompt": "moradia T3 com garagem e evitar piscina",
+      "ok": false,
+      "checks": {
+        "preferredOrRequiredPropertyFeatures": false,
+        "avoidedPropertyFeatures": false
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "7f6a5f9a-4b5f-46eb-aafd-727cd361cf57",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P05",
+      "prompt": "arrendar no porto perto de hospital",
+      "ok": true,
+      "checks": {
+        "mustOrShouldFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "7d664551-f228-4803-8b24-253d977846ac",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 1,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 3
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD HEALTH_HOSPITAL_MIN_M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD HEALTH_HOSPITAL_MIN_M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD HEALTH_HOSPITAL_MIN_M score=100"
+            ]
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD HEALTH_HOSPITAL_MIN_M score=100"
+          ]
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD HEALTH_HOSPITAL_MIN_M score=100"
+          ]
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD HEALTH_HOSPITAL_MIN_M score=100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "prompt": "comprar apartamento em lisboa perto do metro",
+      "ok": true,
+      "checks": {
+        "mustOrShouldFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "a26048bc-5bda-469b-b568-c38154a32a91",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 1,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P07",
+      "prompt": "apartamento T2 zona calma evitar bares e discotecas",
+      "ok": true,
+      "checks": {
+        "avoidFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "7a21b68c-373d-48fa-bbbb-e81e46f6a0b8",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 2,
+          "requiredFeatures": 0,
+          "should": 1,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P08",
+      "prompt": "apartamento com vista mar e varanda",
+      "ok": false,
+      "checks": {
+        "preferredOrRequiredPropertyFeatures": false
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "205c4f9c-573b-4c7c-857f-a92ba2752361",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P09",
+      "prompt": "apartamento mobilado perto de supermercado",
+      "ok": false,
+      "checks": {
+        "mustOrShouldFeatureKeys": true,
+        "preferredOrRequiredPropertyFeatures": false
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "90f49b03-fb02-4a92-9866-fee742af2664",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 1,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P10",
+      "prompt": "T2 perto de creche e escola",
+      "ok": true,
+      "checks": {
+        "mustOrShouldFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "8ab099a3-508a-401f-82cf-e576d1e4bd25",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 2,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 6
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+              "SHOULD EDUCATION_CHILDCARE_MIN_M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+              "SHOULD EDUCATION_CHILDCARE_MIN_M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+              "SHOULD EDUCATION_CHILDCARE_MIN_M score=100"
+            ]
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+            "SHOULD EDUCATION_CHILDCARE_MIN_M score=100"
+          ]
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+            "SHOULD EDUCATION_CHILDCARE_MIN_M score=100"
+          ]
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+            "SHOULD EDUCATION_CHILDCARE_MIN_M score=100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "prompt": "T2 sem piscina",
+      "ok": true,
+      "checks": {
+        "avoidedPropertyFeatures": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "c36831af-ecf5-4ad0-a0e5-368a0eed51f1",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 1,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 0,
+            "reasons": []
+          },
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 0,
+            "reasons": []
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 0,
+            "reasons": []
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": []
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 0,
+          "reasons": []
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "prompt": "não aceito sem elevador",
+      "ok": true,
+      "checks": {
+        "requiredPropertyFeatures": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "30730dce-cc13-40a7-95f2-cff4f994b6d5",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 1,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 2,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 1,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 12,
+            "reasons": [
+              "REQUIRED_FEATURE hit ELEVADOR"
+            ]
+          },
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 0,
+            "reasons": [
+              "REQUIRED_FEATURE miss ELEVADOR"
+            ]
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 0,
+            "reasons": [
+              "REQUIRED_FEATURE miss ELEVADOR"
+            ]
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 12,
+          "reasons": [
+            "REQUIRED_FEATURE hit ELEVADOR"
+          ]
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": [
+            "REQUIRED_FEATURE miss ELEVADOR"
+          ]
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": [
+            "REQUIRED_FEATURE miss ELEVADOR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "prompt": "quero apartamento com garagem e elevador",
+      "ok": true,
+      "checks": {
+        "preferredOrRequiredPropertyFeatures": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "a88ea92a-8b12-4e81-9d7a-e8c95d1ef327",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 2,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P14",
+      "prompt": "perto de praia e evitar bares",
+      "ok": false,
+      "checks": {
+        "mustOrShouldFeatureKeys": false,
+        "avoidFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "dc0143dd-999c-4058-b18e-55e00835e6f2",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 1,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 1,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 0,
+            "reasons": [
+              "AVOID hit FOOD_BAR_MIN_M"
+            ]
+          },
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 0,
+            "reasons": []
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 0,
+            "reasons": []
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": [
+            "AVOID hit FOOD_BAR_MIN_M"
+          ]
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 0,
+          "reasons": []
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "prompt": "zona familiar perto de parque e escola",
+      "ok": true,
+      "checks": {
+        "mustOrShouldFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "579a9327-43b8-436e-b851-2ce8805d5dc7",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 2,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 6
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+              "SHOULD LEISURE_PARK_COUNT_1000M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+              "SHOULD LEISURE_PARK_COUNT_1000M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 58,
+            "reasons": [
+              "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+              "SHOULD LEISURE_PARK_COUNT_1000M score=50"
+            ]
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+            "SHOULD LEISURE_PARK_COUNT_1000M score=100"
+          ]
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+            "SHOULD LEISURE_PARK_COUNT_1000M score=100"
+          ]
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 58,
+          "reasons": [
+            "SHOULD EDUCATION_SCHOOL_MIN_M score=100",
+            "SHOULD LEISURE_PARK_COUNT_1000M score=50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "prompt": "evitar autoestrada e rua movimentada",
+      "ok": true,
+      "checks": {
+        "avoidFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "2fe852e3-51b9-499d-acde-a9a07c70fea6",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 2,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 0,
+            "reasons": []
+          },
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 0,
+            "reasons": []
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 0,
+            "reasons": []
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": []
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 0,
+          "reasons": []
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 0,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "P17",
+      "prompt": "apartamento T1 perto de restaurantes",
+      "ok": true,
+      "checks": {
+        "mustOrShouldFeatureKeys": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "e2a73f32-3595-4cf3-8aed-39b2357e8c40",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 1,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P18",
+      "prompt": "preciso de garagem e evitar bares",
+      "ok": true,
+      "checks": {
+        "avoidFeatureKeys": true,
+        "requiredPropertyFeatures": true
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "8201a98f-3440-452f-ba97-fcd2b3d52910",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 1,
+          "requiredFeatures": 1,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 3,
+          "avoidHitCount": 1,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 12,
+            "reasons": [
+              "REQUIRED_FEATURE hit GARAGEM"
+            ]
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 12,
+            "reasons": [
+              "REQUIRED_FEATURE hit GARAGEM"
+            ]
+          },
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 4,
+            "reasons": [
+              "AVOID hit FOOD_BAR_MIN_M",
+              "REQUIRED_FEATURE hit GARAGEM"
+            ]
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 12,
+          "reasons": [
+            "REQUIRED_FEATURE hit GARAGEM"
+          ]
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 12,
+          "reasons": [
+            "REQUIRED_FEATURE hit GARAGEM"
+          ]
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 4,
+          "reasons": [
+            "AVOID hit FOOD_BAR_MIN_M",
+            "REQUIRED_FEATURE hit GARAGEM"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "prompt": "quero comprar apartamento no porto T2",
+      "ok": true,
+      "checks": {},
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "7df40efb-3c39-4bb6-be36-f7e99c53fd3b",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 0,
+        "returned": 0,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 0,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 0
+        },
+        "topReasonSamples": [],
+        "engine": "spring_v1"
+      },
+      "topResults": []
+    },
+    {
+      "id": "P20",
+      "prompt": "arrendamento T2 com varanda perto do metro",
+      "ok": false,
+      "checks": {
+        "mustOrShouldFeatureKeys": true,
+        "preferredOrRequiredPropertyFeatures": false
+      },
+      "debugQuery": {
+        "source": "spring_listing_search_v1",
+        "queryId": "e671fda4-6f28-4259-85ae-068f58ab656e",
+        "totalDbRows": 3,
+        "totalAfterHardFilters": 3,
+        "returned": 3,
+        "ruleCounts": {
+          "avoidedFeatures": 0,
+          "avoid": 0,
+          "requiredFeatures": 0,
+          "should": 1,
+          "preferredFeatures": 0,
+          "must": 0
+        },
+        "reasonStatsPage": {
+          "requiredFeatureMissCount": 0,
+          "mustCount": 0,
+          "requiredFeatureHitCount": 0,
+          "avoidHitCount": 0,
+          "shouldCount": 3
+        },
+        "topReasonSamples": [
+          {
+            "listingId": "cmllj6ejz0009x5i29abltlw0",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD TRANSPORT_METRO_MIN_M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllizeb10002x5i2r2vuxq1r",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD TRANSPORT_METRO_MIN_M score=100"
+            ]
+          },
+          {
+            "listingId": "cmllemxnu0001x5l7j3quv2t2",
+            "finalScore": 70,
+            "reasons": [
+              "SHOULD TRANSPORT_METRO_MIN_M score=100"
+            ]
+          }
+        ],
+        "engine": "spring_v1"
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "listingId": "cmllj6ejz0009x5i29abltlw0",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD TRANSPORT_METRO_MIN_M score=100"
+          ]
+        },
+        {
+          "rank": 2,
+          "listingId": "cmllizeb10002x5i2r2vuxq1r",
+          "title": "Apartamento T2 em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD TRANSPORT_METRO_MIN_M score=100"
+          ]
+        },
+        {
+          "rank": 3,
+          "listingId": "cmllemxnu0001x5l7j3quv2t2",
+          "title": "Apartamento T2 perto do metro em Porto",
+          "matchScore": 70,
+          "reasons": [
+            "SHOULD TRANSPORT_METRO_MIN_M score=100"
+          ]
+        }
+      ]
+    }
+  ]
+}

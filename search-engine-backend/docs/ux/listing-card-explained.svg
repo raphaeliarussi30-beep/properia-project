@@ -1,0 +1,73 @@
+<svg width="1280" height="820" viewBox="0 0 1280 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F4EC"/>
+      <stop offset="1" stop-color="#EDE7DA"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="88" y1="112" x2="584" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7E2E9"/>
+      <stop offset="1" stop-color="#A8B9C5"/>
+    </linearGradient>
+    <filter id="shadow" x="40" y="70" width="1200" height="700" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#3B3B3B" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .title { font: 700 30px 'Georgia', serif; fill: #1F2A2E; }
+      .subtitle { font: 500 18px 'Arial', sans-serif; fill: #4A575D; }
+      .price { font: 700 34px 'Arial', sans-serif; fill: #132026; }
+      .chip { font: 600 15px 'Arial', sans-serif; fill: #203038; }
+      .body { font: 500 16px 'Arial', sans-serif; fill: #24343B; }
+      .small { font: 500 14px 'Arial', sans-serif; fill: #4C5D66; }
+      .metric { font: 700 16px 'Arial', sans-serif; fill: #122329; }
+      .ok { fill: #1D6E43; }
+      .warn { fill: #9A5A1A; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="820" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="90" width="1140" height="640" rx="26" fill="#FFFDF8"/>
+  </g>
+
+  <rect x="92" y="112" width="492" height="270" rx="18" fill="url(#hero)"/>
+  <rect x="110" y="132" width="190" height="34" rx="17" fill="#0F4C5C"/>
+  <text x="142" y="155" fill="#FFFFFF" font-family="Arial" font-size="15" font-weight="700">82% match com seu prompt</text>
+
+  <rect x="92" y="404" width="492" height="304" rx="18" fill="#F3F0E7"/>
+  <text x="116" y="438" class="title">Por que este imóvel apareceu?</text>
+  <text x="116" y="470" class="body">• FAMILY forte: escola a 450m, creche a 700m</text>
+  <text x="116" y="500" class="body">• QUIET: sem bares/discotecas no raio crítico</text>
+  <text x="116" y="530" class="body">• GREEN: 3 parques em 1km</text>
+  <text x="116" y="560" class="body">• MUST atendidos: escola, farmácia, garagem</text>
+  <text x="116" y="590" class="body">• SHOULD atendidos: varanda, vista mar</text>
+  <text x="116" y="620" class="small">Preferência faltante: mobilado</text>
+
+  <text x="620" y="154" class="title">T4 em Matosinhos Sul</text>
+  <text x="620" y="186" class="subtitle">Rua Brito Capelo • 142 m² • 2 vagas</text>
+  <text x="620" y="236" class="price">€ 645.000</text>
+
+  <rect x="620" y="264" width="120" height="34" rx="17" fill="#E6F4EA"/>
+  <text x="650" y="286" class="chip ok">BUY</text>
+  <rect x="750" y="264" width="170" height="34" rx="17" fill="#E9F0F8"/>
+  <text x="771" y="286" class="chip">Raio: 2km</text>
+  <rect x="930" y="264" width="210" height="34" rx="17" fill="#F8EFD8"/>
+  <text x="952" y="286" class="chip warn">Sem vida noturna</text>
+
+  <rect x="620" y="320" width="540" height="122" rx="14" fill="#F8F5EC"/>
+  <text x="642" y="350" class="metric">MUST (passou)</text>
+  <text x="642" y="378" class="body">EDUCATION_SCHOOL_MIN_M ≤ 1200m  •  atual: 450m</text>
+  <text x="642" y="404" class="body">HEALTH_PHARMACY_MIN_M ≤ 800m  •  atual: 620m</text>
+  <text x="642" y="430" class="body">LISTING_HAS_GARAGEM  •  true</text>
+
+  <rect x="620" y="456" width="540" height="108" rx="14" fill="#EEF5F0"/>
+  <text x="642" y="486" class="metric">SHOULD (ganho de ranking)</text>
+  <text x="642" y="514" class="body">LEISURE_PARK_COUNT_1000M ≥ 2  •  atual: 3</text>
+  <text x="642" y="540" class="body">LISTING_HAS_VARANDA  •  LISTING_HAS_VISTA_MAR</text>
+
+  <rect x="620" y="578" width="540" height="130" rx="14" fill="#F9F1EE"/>
+  <text x="642" y="608" class="metric">AVOID (sem violações)</text>
+  <text x="642" y="636" class="body">FOOD_BAR_MIN_M ≤ 400m  •  atual: 890m ✓</text>
+  <text x="642" y="662" class="body">FOOD_NIGHTCLUB_MIN_M ≤ 1000m  •  atual: 1500m ✓</text>
+  <text x="642" y="688" class="small">Resultado: rank alto por aderência + contexto familiar.</text>
+</svg>

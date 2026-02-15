@@ -1,0 +1,103 @@
+export type Language = "pt" | "es" | "fr";
+
+export const translations: Record<Language, Record<string, string>> = {
+  pt: {
+    "nav.buy": "Comprar",
+    "nav.rent": "Arrendar",
+    "nav.list": "Anunciar",
+    "nav.viewListings": "Ver imoveis",
+    "nav.favorites": "Favoritos",
+    "nav.alerts": "Alertas",
+    "home.heroTitle": "Descreva o imóvel. A ProperIA faz o resto.",
+    "home.heroSubtitle": "O jeito mais inteligente de encontrar imóveis em Portugal",
+    "home.searchPlaceholder":
+      "Porto, T2, até 250k, varanda",
+    "home.searchButton": "Encontrar imóveis",
+    "listings.breadcrumbPrefix": "Properia > Quartos, Estúdios e Apartamentos para arrendar em",
+    "listings.titlePrefix": "Quartos, Estúdios e Apartamentos para arrendar em",
+    "listings.resultsLabel": "resultados",
+    "listings.visibleLabel": "imóveis visíveis no mapa",
+    "listings.sortBy": "Ordenar por",
+    "listings.bestResults": "Melhores resultados",
+    "listings.filters": "Filtros",
+    "listings.createAlert": "Criar alerta",
+    "listings.placeholderCity": "Porto",
+    "listings.calendar": "Calendario",
+    "listings.budget": "Definir orcamento",
+    "listings.people": "Pessoas",
+    "listings.preferences": "Preferencias",
+    "listings.city": "Cidade",
+    "listings.typology": "Tipologia",
+    "listings.noneVisible": "Nenhum imóvel visível no mapa. Ajuste o zoom ou arraste o mapa.",
+    "listings.noneFound": "Nenhum imóvel encontrado. Tente ajustar os filtros.",
+  },
+  es: {
+    "nav.buy": "Comprar",
+    "nav.rent": "Alquilar",
+    "nav.list": "Anunciar",
+    "nav.viewListings": "Ver inmuebles",
+    "nav.favorites": "Favoritos",
+    "nav.alerts": "Alertas",
+    "home.heroTitle": "Encuentra viviendas con filtros claros y rápidos.",
+    "home.heroSubtitle":
+      "Elige ciudad, tipología y presupuesto para ver resultados.",
+    "home.searchPlaceholder":
+      "Oporto, T2, hasta 250k, balcón",
+    "home.searchButton": "Encontrar inmuebles",
+    "listings.breadcrumbPrefix":
+      "Properia > Habitaciones, Estudios y Apartamentos para alquilar en",
+    "listings.titlePrefix":
+      "Habitaciones, Estudios y Apartamentos para alquilar en",
+    "listings.resultsLabel": "resultados",
+    "listings.visibleLabel": "inmuebles visibles en el mapa",
+    "listings.sortBy": "Ordenar por",
+    "listings.bestResults": "Mejores resultados",
+    "listings.filters": "Filtros",
+    "listings.createAlert": "Crear alerta",
+    "listings.placeholderCity": "Oporto",
+    "listings.calendar": "Calendario",
+    "listings.budget": "Definir presupuesto",
+    "listings.people": "Personas",
+    "listings.preferences": "Preferencias",
+    "listings.city": "Ciudad",
+    "listings.typology": "Tipología",
+    "listings.noneVisible":
+      "No hay inmuebles visibles en el mapa. Ajusta el zoom o mueve el mapa.",
+    "listings.noneFound":
+      "No se encontraron inmuebles. Intenta ajustar los filtros.",
+  },
+  fr: {
+    "nav.buy": "Acheter",
+    "nav.rent": "Louer",
+    "nav.list": "Annoncer",
+    "nav.viewListings": "Voir les biens",
+    "nav.favorites": "Favoris",
+    "nav.alerts": "Alertes",
+    "home.heroTitle": "Trouvez des biens avec des filtres simples.",
+    "home.heroSubtitle":
+      "Choisissez la ville, la typologie et le budget pour voir des résultats.",
+    "home.searchPlaceholder":
+      "Porto, T2, jusqu'à 250k, balcon",
+    "home.searchButton": "Trouver des biens",
+    "listings.breadcrumbPrefix":
+      "Properia > Chambres, Studios et Appartements à louer à",
+    "listings.titlePrefix": "Chambres, Studios et Appartements à louer à",
+    "listings.resultsLabel": "résultats",
+    "listings.visibleLabel": "biens visibles sur la carte",
+    "listings.sortBy": "Trier par",
+    "listings.bestResults": "Meilleurs résultats",
+    "listings.filters": "Filtres",
+    "listings.createAlert": "Créer une alerte",
+    "listings.placeholderCity": "Porto",
+    "listings.calendar": "Calendrier",
+    "listings.budget": "Définir le budget",
+    "listings.people": "Personnes",
+    "listings.preferences": "Préférences",
+    "listings.city": "Ville",
+    "listings.typology": "Typologie",
+    "listings.noneVisible":
+      "Aucun bien visible sur la carte. Ajustez le zoom ou déplacez la carte.",
+    "listings.noneFound":
+      "Aucun bien trouvé. Essayez d'ajuster les filtres.",
+  },
+};

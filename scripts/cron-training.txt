@@ -1,0 +1,1 @@
+0 3 * * * cd /Users/raphaeliarussi/Documents/test && /Users/raphaeliarussi/Documents/test/.venv/bin/python -m service-ml.train && /Users/raphaeliarussi/Documents/test/.venv/bin/python -m service-ml.eval
